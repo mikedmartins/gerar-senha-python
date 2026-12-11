@@ -1,18 +1,34 @@
-<h3>Gerador de Senha</h3>
+# Gerador de senhas (terminal)
 
-:hammer: Funcionalidades do projeto- `Funcionalidade 1`: Sistema para gerar senha em 4 níveis. 
-<br><br>
-1 - SOMENTE LETRAS MINÚSCULAS
-<br>
-2 - NÚMEROS MINÚSCULOS E MAIÚSCULOS
-<br>
-3 - LETRAS E NÚMEROS
-<br>
-4 - LETRAS, NÚMEROS E CARACTERES
-<br>
-<br>
-<b>Arquivo: GerarSenha.py</b>
-	
-![Badge em Desenvolvimento](http://img.shields.io/static/v1?label=STATUS&message=CONCLUÍDO&color=GREEN&style=for-the-badge)
+> Script em Python que gera senhas aleatórias com tamanho e nível de complexidade escolhidos pelo usuário.
 
-<hr>
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+
+## Funcionalidades
+
+Quatro níveis de complexidade:
+
+1. Somente letras minúsculas
+2. Letras minúsculas e maiúsculas
+3. Letras e números
+4. Letras, números e caracteres especiais
+
+## Tecnologias
+
+- Python 3 (somente biblioteca padrão: `string` e `random`)
+
+## Como executar
+
+```bash
+python GerarSenha.py
+```
+
+Veja também a versão web: [password-generator-web-app](https://github.com/mikedmartins/password-generator-web-app).
+
+## Licença
+
+Distribuído sob a licença MIT. Veja [LICENSE](LICENSE).
+
+---
+
+Feito por [Mike Martins](https://github.com/mikedmartins) · Fortaleza, CE
