@@ -15,12 +15,12 @@ Quatro níveis de complexidade:
 
 ## Tecnologias
 
-- Python 3 (somente biblioteca padrão: `string` e `random`)
+- Python 3 (somente biblioteca padrão: `string` e `secrets`, o módulo indicado para gerar senhas)
 
 ## Como executar
 
 ```bash
-python GerarSenha.py
+python src/gerar_senha.py
 ```
 
 Veja também a versão web: [password-generator-web-app](https://github.com/mikedmartins/password-generator-web-app).
